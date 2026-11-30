@@ -3895,5 +3895,37 @@
     "name": "Gujarat",
     "slug": "gujarat",
     "description": "Gujarat State Travel Hub"
+  },
+  {
+    "name": "Shimla",
+    "description": "Himachal Capital & Hill Station Hub"
+  },
+  {
+    "name": "Manali",
+    "description": "Himalayan Tourism & Adventure Hub"
+  },
+  {
+    "name": "Rishikesh",
+    "description": "Yoga & Pilgrimage Travel Hub"
+  },
+  {
+    "name": "Vrindavan",
+    "description": "Holy Krishna Pilgrimage Hub"
+  },
+  {
+    "name": "Bodh Gaya",
+    "description": "World Buddhist Pilgrimage Hub"
+  },
+  {
+    "name": "Mussoorie",
+    "description": "Queen of the Hills Tourism Hub"
+  },
+  {
+    "name": "Ooty",
+    "description": "Nilgiris Hill Station Hub"
+  },
+  {
+    "name": "Pushkar",
+    "description": "Sacred Lake & Desert Culture Hub"
   }
 ]

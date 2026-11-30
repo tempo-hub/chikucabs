@@ -101179,5 +101179,911 @@
   },
   {
     "url": "/waghodia/waghodia-to-vapi-cab-fare"
+  },
+  {
+    "url": "/mathura/mathura-to-delhi-cab-fare"
+  },
+  {
+    "url": "/mathura/mathura-to-agra-cab-fare"
+  },
+  {
+    "url": "/mathura/mathura-to-vrindavan-cab-fare"
+  },
+  {
+    "url": "/mathura/mathura-to-jaipur-cab-fare"
+  },
+  {
+    "url": "/mathura/mathura-to-gurgaon-cab-fare"
+  },
+  {
+    "url": "/mathura/mathura-to-noida-cab-fare"
+  },
+  {
+    "url": "/mathura/mathura-to-haridwar-cab-fare"
+  },
+  {
+    "url": "/mathura/mathura-to-gwalior-cab-fare"
+  },
+  {
+    "url": "/agra/agra-to-delhi-cab-fare"
+  },
+  {
+    "url": "/agra/agra-to-jaipur-cab-fare"
+  },
+  {
+    "url": "/agra/agra-to-mathura-cab-fare"
+  },
+  {
+    "url": "/agra/agra-to-vrindavan-cab-fare"
+  },
+  {
+    "url": "/agra/agra-to-lucknow-cab-fare"
+  },
+  {
+    "url": "/agra/agra-to-gwalior-cab-fare"
+  },
+  {
+    "url": "/agra/agra-to-kanpur-cab-fare"
+  },
+  {
+    "url": "/agra/agra-to-noida-cab-fare"
+  },
+  {
+    "url": "/vrindavan/vrindavan-to-delhi-cab-fare"
+  },
+  {
+    "url": "/vrindavan/vrindavan-to-agra-cab-fare"
+  },
+  {
+    "url": "/vrindavan/vrindavan-to-mathura-cab-fare"
+  },
+  {
+    "url": "/vrindavan/vrindavan-to-jaipur-cab-fare"
+  },
+  {
+    "url": "/vrindavan/vrindavan-to-gurgaon-cab-fare"
+  },
+  {
+    "url": "/vrindavan/vrindavan-to-noida-cab-fare"
+  },
+  {
+    "url": "/vrindavan/vrindavan-to-haridwar-cab-fare"
+  },
+  {
+    "url": "/vrindavan/vrindavan-to-lucknow-cab-fare"
+  },
+  {
+    "url": "/jaipur/jaipur-to-delhi-cab-fare"
+  },
+  {
+    "url": "/jaipur/jaipur-to-agra-cab-fare"
+  },
+  {
+    "url": "/jaipur/jaipur-to-ajmer-cab-fare"
+  },
+  {
+    "url": "/jaipur/jaipur-to-pushkar-cab-fare"
+  },
+  {
+    "url": "/jaipur/jaipur-to-jodhpur-cab-fare"
+  },
+  {
+    "url": "/jaipur/jaipur-to-udaipur-cab-fare"
+  },
+  {
+    "url": "/jaipur/jaipur-to-bikaner-cab-fare"
+  },
+  {
+    "url": "/jaipur/jaipur-to-khatu-shyam-cab-fare"
+  },
+  {
+    "url": "/gaya/gaya-to-patna-cab-fare"
+  },
+  {
+    "url": "/gaya/gaya-to-bodhgaya-cab-fare"
+  },
+  {
+    "url": "/gaya/gaya-to-rajgir-cab-fare"
+  },
+  {
+    "url": "/gaya/gaya-to-nalanda-cab-fare"
+  },
+  {
+    "url": "/gaya/gaya-to-ranchi-cab-fare"
+  },
+  {
+    "url": "/gaya/gaya-to-kolkata-cab-fare"
+  },
+  {
+    "url": "/gaya/gaya-to-deoghar-cab-fare"
+  },
+  {
+    "url": "/bodhgaya/bodhgaya-to-varanasi-cab-fare"
+  },
+  {
+    "url": "/bodhgaya/bodhgaya-to-patna-cab-fare"
+  },
+  {
+    "url": "/bodhgaya/bodhgaya-to-gaya-cab-fare"
+  },
+  {
+    "url": "/bodhgaya/bodhgaya-to-rajgir-cab-fare"
+  },
+  {
+    "url": "/bodhgaya/bodhgaya-to-nalanda-cab-fare"
+  },
+  {
+    "url": "/bodhgaya/bodhgaya-to-ranchi-cab-fare"
+  },
+  {
+    "url": "/bodhgaya/bodhgaya-to-kolkata-cab-fare"
+  },
+  {
+    "url": "/bodhgaya/bodhgaya-to-deoghar-cab-fare"
+  },
+  {
+    "url": "/bodh-gaya/bodh-gaya-to-varanasi-cab-fare"
+  },
+  {
+    "url": "/bodh-gaya/bodh-gaya-to-patna-cab-fare"
+  },
+  {
+    "url": "/bodh-gaya/bodh-gaya-to-gaya-cab-fare"
+  },
+  {
+    "url": "/bodh-gaya/bodh-gaya-to-rajgir-cab-fare"
+  },
+  {
+    "url": "/bodh-gaya/bodh-gaya-to-nalanda-cab-fare"
+  },
+  {
+    "url": "/bodh-gaya/bodh-gaya-to-ranchi-cab-fare"
+  },
+  {
+    "url": "/bodh-gaya/bodh-gaya-to-kolkata-cab-fare"
+  },
+  {
+    "url": "/bodh-gaya/bodh-gaya-to-deoghar-cab-fare"
+  },
+  {
+    "url": "/patna/patna-to-varanasi-cab-fare"
+  },
+  {
+    "url": "/patna/patna-to-gaya-cab-fare"
+  },
+  {
+    "url": "/patna/patna-to-bodhgaya-cab-fare"
+  },
+  {
+    "url": "/patna/patna-to-rajgir-cab-fare"
+  },
+  {
+    "url": "/patna/patna-to-muzaffarpur-cab-fare"
+  },
+  {
+    "url": "/patna/patna-to-darbhanga-cab-fare"
+  },
+  {
+    "url": "/patna/patna-to-ranchi-cab-fare"
+  },
+  {
+    "url": "/patna/patna-to-gorakhpur-cab-fare"
+  },
+  {
+    "url": "/gorakhpur/gorakhpur-to-varanasi-cab-fare"
+  },
+  {
+    "url": "/gorakhpur/gorakhpur-to-ayodhya-cab-fare"
+  },
+  {
+    "url": "/gorakhpur/gorakhpur-to-lucknow-cab-fare"
+  },
+  {
+    "url": "/gorakhpur/gorakhpur-to-kushinagar-cab-fare"
+  },
+  {
+    "url": "/gorakhpur/gorakhpur-to-kathmandu-cab-fare"
+  },
+  {
+    "url": "/gorakhpur/gorakhpur-to-patna-cab-fare"
+  },
+  {
+    "url": "/gorakhpur/gorakhpur-to-prayagraj-cab-fare"
+  },
+  {
+    "url": "/gorakhpur/gorakhpur-to-basti-cab-fare"
+  },
+  {
+    "url": "/ranchi/ranchi-to-varanasi-cab-fare"
+  },
+  {
+    "url": "/ranchi/ranchi-to-patna-cab-fare"
+  },
+  {
+    "url": "/ranchi/ranchi-to-gaya-cab-fare"
+  },
+  {
+    "url": "/ranchi/ranchi-to-jamshedpur-cab-fare"
+  },
+  {
+    "url": "/ranchi/ranchi-to-dhanbad-cab-fare"
+  },
+  {
+    "url": "/ranchi/ranchi-to-bokaro-cab-fare"
+  },
+  {
+    "url": "/ranchi/ranchi-to-deoghar-cab-fare"
+  },
+  {
+    "url": "/ranchi/ranchi-to-kolkata-cab-fare"
+  },
+  {
+    "url": "/chandigarh/chandigarh-to-delhi-cab-fare"
+  },
+  {
+    "url": "/chandigarh/chandigarh-to-shimla-cab-fare"
+  },
+  {
+    "url": "/chandigarh/chandigarh-to-manali-cab-fare"
+  },
+  {
+    "url": "/chandigarh/chandigarh-to-amritsar-cab-fare"
+  },
+  {
+    "url": "/chandigarh/chandigarh-to-dharamshala-cab-fare"
+  },
+  {
+    "url": "/chandigarh/chandigarh-to-rishikesh-cab-fare"
+  },
+  {
+    "url": "/chandigarh/chandigarh-to-haridwar-cab-fare"
+  },
+  {
+    "url": "/chandigarh/chandigarh-to-dehradun-cab-fare"
+  },
+  {
+    "url": "/shimla/shimla-to-delhi-cab-fare"
+  },
+  {
+    "url": "/shimla/shimla-to-chandigarh-cab-fare"
+  },
+  {
+    "url": "/shimla/shimla-to-manali-cab-fare"
+  },
+  {
+    "url": "/shimla/shimla-to-kullu-cab-fare"
+  },
+  {
+    "url": "/shimla/shimla-to-kalka-cab-fare"
+  },
+  {
+    "url": "/shimla/shimla-to-amritsar-cab-fare"
+  },
+  {
+    "url": "/shimla/shimla-to-dharamshala-cab-fare"
+  },
+  {
+    "url": "/shimla/shimla-to-dehradun-cab-fare"
+  },
+  {
+    "url": "/manali/manali-to-delhi-cab-fare"
+  },
+  {
+    "url": "/manali/manali-to-chandigarh-cab-fare"
+  },
+  {
+    "url": "/manali/manali-to-shimla-cab-fare"
+  },
+  {
+    "url": "/manali/manali-to-kullu-cab-fare"
+  },
+  {
+    "url": "/manali/manali-to-dharamshala-cab-fare"
+  },
+  {
+    "url": "/manali/manali-to-kasol-cab-fare"
+  },
+  {
+    "url": "/manali/manali-to-amritsar-cab-fare"
+  },
+  {
+    "url": "/manali/manali-to-leh-cab-fare"
+  },
+  {
+    "url": "/rishikesh/rishikesh-to-delhi-cab-fare"
+  },
+  {
+    "url": "/rishikesh/rishikesh-to-dehradun-cab-fare"
+  },
+  {
+    "url": "/rishikesh/rishikesh-to-haridwar-cab-fare"
+  },
+  {
+    "url": "/rishikesh/rishikesh-to-mussoorie-cab-fare"
+  },
+  {
+    "url": "/rishikesh/rishikesh-to-chandigarh-cab-fare"
+  },
+  {
+    "url": "/rishikesh/rishikesh-to-badrinath-cab-fare"
+  },
+  {
+    "url": "/rishikesh/rishikesh-to-kedarnath-cab-fare"
+  },
+  {
+    "url": "/rishikesh/rishikesh-to-shimla-cab-fare"
+  },
+  {
+    "url": "/mussoorie/mussoorie-to-dehradun-cab-fare"
+  },
+  {
+    "url": "/mussoorie/mussoorie-to-delhi-cab-fare"
+  },
+  {
+    "url": "/mussoorie/mussoorie-to-haridwar-cab-fare"
+  },
+  {
+    "url": "/mussoorie/mussoorie-to-rishikesh-cab-fare"
+  },
+  {
+    "url": "/mussoorie/mussoorie-to-chandigarh-cab-fare"
+  },
+  {
+    "url": "/mussoorie/mussoorie-to-dhanaulti-cab-fare"
+  },
+  {
+    "url": "/mussoorie/mussoorie-to-saharanpur-cab-fare"
+  },
+  {
+    "url": "/mussoorie/mussoorie-to-roorkee-cab-fare"
+  },
+  {
+    "url": "/nainital/nainital-to-delhi-cab-fare"
+  },
+  {
+    "url": "/nainital/nainital-to-kathgodam-cab-fare"
+  },
+  {
+    "url": "/nainital/nainital-to-haldwani-cab-fare"
+  },
+  {
+    "url": "/nainital/nainital-to-jim-corbett-cab-fare"
+  },
+  {
+    "url": "/nainital/nainital-to-almora-cab-fare"
+  },
+  {
+    "url": "/nainital/nainital-to-ranikhet-cab-fare"
+  },
+  {
+    "url": "/nainital/nainital-to-bareilly-cab-fare"
+  },
+  {
+    "url": "/nainital/nainital-to-dehradun-cab-fare"
+  },
+  {
+    "url": "/prayagraj/prayagraj-to-varanasi-cab-fare"
+  },
+  {
+    "url": "/prayagraj/prayagraj-to-lucknow-cab-fare"
+  },
+  {
+    "url": "/prayagraj/prayagraj-to-ayodhya-cab-fare"
+  },
+  {
+    "url": "/prayagraj/prayagraj-to-kanpur-cab-fare"
+  },
+  {
+    "url": "/prayagraj/prayagraj-to-chitrakoot-cab-fare"
+  },
+  {
+    "url": "/prayagraj/prayagraj-to-delhi-cab-fare"
+  },
+  {
+    "url": "/prayagraj/prayagraj-to-mirzapur-cab-fare"
+  },
+  {
+    "url": "/prayagraj/prayagraj-to-gorakhpur-cab-fare"
+  },
+  {
+    "url": "/kanpur/kanpur-to-agra-cab-fare"
+  },
+  {
+    "url": "/kanpur/kanpur-to-delhi-cab-fare"
+  },
+  {
+    "url": "/kanpur/kanpur-to-prayagraj-cab-fare"
+  },
+  {
+    "url": "/kanpur/kanpur-to-varanasi-cab-fare"
+  },
+  {
+    "url": "/kanpur/kanpur-to-jhansi-cab-fare"
+  },
+  {
+    "url": "/kanpur/kanpur-to-gwalior-cab-fare"
+  },
+  {
+    "url": "/kanpur/kanpur-to-ayodhya-cab-fare"
+  },
+  {
+    "url": "/shirdi/shirdi-to-mumbai-cab-fare"
+  },
+  {
+    "url": "/shirdi/shirdi-to-pune-cab-fare"
+  },
+  {
+    "url": "/shirdi/shirdi-to-nashik-cab-fare"
+  },
+  {
+    "url": "/shirdi/shirdi-to-aurangabad-cab-fare"
+  },
+  {
+    "url": "/shirdi/shirdi-to-ahmednagar-cab-fare"
+  },
+  {
+    "url": "/shirdi/shirdi-to-surat-cab-fare"
+  },
+  {
+    "url": "/shirdi/shirdi-to-shani-shingnapur-cab-fare"
+  },
+  {
+    "url": "/shirdi/shirdi-to-thane-cab-fare"
+  },
+  {
+    "url": "/mysore/mysore-to-bangalore-cab-fare"
+  },
+  {
+    "url": "/mysore/mysore-to-ooty-cab-fare"
+  },
+  {
+    "url": "/mysore/mysore-to-coorg-cab-fare"
+  },
+  {
+    "url": "/mysore/mysore-to-wayanad-cab-fare"
+  },
+  {
+    "url": "/mysore/mysore-to-bandipur-cab-fare"
+  },
+  {
+    "url": "/mysore/mysore-to-hassan-cab-fare"
+  },
+  {
+    "url": "/mysore/mysore-to-mangalore-cab-fare"
+  },
+  {
+    "url": "/mysore/mysore-to-chikmagalur-cab-fare"
+  },
+  {
+    "url": "/ooty/ooty-to-coimbatore-cab-fare"
+  },
+  {
+    "url": "/ooty/ooty-to-mysore-cab-fare"
+  },
+  {
+    "url": "/ooty/ooty-to-bangalore-cab-fare"
+  },
+  {
+    "url": "/ooty/ooty-to-coonoor-cab-fare"
+  },
+  {
+    "url": "/ooty/ooty-to-wayanad-cab-fare"
+  },
+  {
+    "url": "/ooty/ooty-to-mudumalai-cab-fare"
+  },
+  {
+    "url": "/ooty/ooty-to-calicut-cab-fare"
+  },
+  {
+    "url": "/ooty/ooty-to-kochi-cab-fare"
+  },
+  {
+    "url": "/coimbatore/coimbatore-to-ooty-cab-fare"
+  },
+  {
+    "url": "/coimbatore/coimbatore-to-bangalore-cab-fare"
+  },
+  {
+    "url": "/coimbatore/coimbatore-to-chennai-cab-fare"
+  },
+  {
+    "url": "/coimbatore/coimbatore-to-madurai-cab-fare"
+  },
+  {
+    "url": "/coimbatore/coimbatore-to-palakkad-cab-fare"
+  },
+  {
+    "url": "/coimbatore/coimbatore-to-kochi-cab-fare"
+  },
+  {
+    "url": "/coimbatore/coimbatore-to-mysore-cab-fare"
+  },
+  {
+    "url": "/coimbatore/coimbatore-to-munnar-cab-fare"
+  },
+  {
+    "url": "/tirupati/tirupati-to-chennai-cab-fare"
+  },
+  {
+    "url": "/tirupati/tirupati-to-bangalore-cab-fare"
+  },
+  {
+    "url": "/tirupati/tirupati-to-vellore-cab-fare"
+  },
+  {
+    "url": "/tirupati/tirupati-to-kanchipuram-cab-fare"
+  },
+  {
+    "url": "/tirupati/tirupati-to-nellore-cab-fare"
+  },
+  {
+    "url": "/tirupati/tirupati-to-hyderabad-cab-fare"
+  },
+  {
+    "url": "/tirupati/tirupati-to-vijayawada-cab-fare"
+  },
+  {
+    "url": "/tirupati/tirupati-to-pondicherry-cab-fare"
+  },
+  {
+    "url": "/goa/goa-to-mumbai-cab-fare"
+  },
+  {
+    "url": "/goa/goa-to-pune-cab-fare"
+  },
+  {
+    "url": "/goa/goa-to-bangalore-cab-fare"
+  },
+  {
+    "url": "/goa/goa-to-belgaum-cab-fare"
+  },
+  {
+    "url": "/goa/goa-to-kolhapur-cab-fare"
+  },
+  {
+    "url": "/goa/goa-to-hubli-cab-fare"
+  },
+  {
+    "url": "/goa/goa-to-mangalore-cab-fare"
+  },
+  {
+    "url": "/goa/goa-to-gokarna-cab-fare"
+  },
+  {
+    "url": "/jodhpur/jodhpur-to-jaipur-cab-fare"
+  },
+  {
+    "url": "/jodhpur/jodhpur-to-udaipur-cab-fare"
+  },
+  {
+    "url": "/jodhpur/jodhpur-to-jaisalmer-cab-fare"
+  },
+  {
+    "url": "/jodhpur/jodhpur-to-bikaner-cab-fare"
+  },
+  {
+    "url": "/jodhpur/jodhpur-to-ajmer-cab-fare"
+  },
+  {
+    "url": "/jodhpur/jodhpur-to-pushkar-cab-fare"
+  },
+  {
+    "url": "/jodhpur/jodhpur-to-mount-abu-cab-fare"
+  },
+  {
+    "url": "/jodhpur/jodhpur-to-ahmedabad-cab-fare"
+  },
+  {
+    "url": "/udaipur/udaipur-to-ahmedabad-cab-fare"
+  },
+  {
+    "url": "/udaipur/udaipur-to-jaipur-cab-fare"
+  },
+  {
+    "url": "/udaipur/udaipur-to-jodhpur-cab-fare"
+  },
+  {
+    "url": "/udaipur/udaipur-to-mount-abu-cab-fare"
+  },
+  {
+    "url": "/udaipur/udaipur-to-nathdwara-cab-fare"
+  },
+  {
+    "url": "/udaipur/udaipur-to-chittorgarh-cab-fare"
+  },
+  {
+    "url": "/udaipur/udaipur-to-kumbhalgarh-cab-fare"
+  },
+  {
+    "url": "/udaipur/udaipur-to-kota-cab-fare"
+  },
+  {
+    "url": "/ajmer/ajmer-to-jaipur-cab-fare"
+  },
+  {
+    "url": "/ajmer/ajmer-to-pushkar-cab-fare"
+  },
+  {
+    "url": "/ajmer/ajmer-to-jodhpur-cab-fare"
+  },
+  {
+    "url": "/ajmer/ajmer-to-udaipur-cab-fare"
+  },
+  {
+    "url": "/ajmer/ajmer-to-bikaner-cab-fare"
+  },
+  {
+    "url": "/ajmer/ajmer-to-delhi-cab-fare"
+  },
+  {
+    "url": "/ajmer/ajmer-to-kota-cab-fare"
+  },
+  {
+    "url": "/ajmer/ajmer-to-chittorgarh-cab-fare"
+  },
+  {
+    "url": "/pushkar/pushkar-to-ajmer-cab-fare"
+  },
+  {
+    "url": "/pushkar/pushkar-to-jaipur-cab-fare"
+  },
+  {
+    "url": "/pushkar/pushkar-to-jodhpur-cab-fare"
+  },
+  {
+    "url": "/pushkar/pushkar-to-udaipur-cab-fare"
+  },
+  {
+    "url": "/pushkar/pushkar-to-bikaner-cab-fare"
+  },
+  {
+    "url": "/pushkar/pushkar-to-delhi-cab-fare"
+  },
+  {
+    "url": "/pushkar/pushkar-to-khatu-shyam-cab-fare"
+  },
+  {
+    "url": "/pushkar/pushkar-to-mount-abu-cab-fare"
+  },
+  {
+    "url": "/bikaner/bikaner-to-jaipur-cab-fare"
+  },
+  {
+    "url": "/bikaner/bikaner-to-jodhpur-cab-fare"
+  },
+  {
+    "url": "/bikaner/bikaner-to-jaisalmer-cab-fare"
+  },
+  {
+    "url": "/bikaner/bikaner-to-ajmer-cab-fare"
+  },
+  {
+    "url": "/bikaner/bikaner-to-delhi-cab-fare"
+  },
+  {
+    "url": "/bikaner/bikaner-to-deshnoke-cab-fare"
+  },
+  {
+    "url": "/bikaner/bikaner-to-nagaur-cab-fare"
+  },
+  {
+    "url": "/bikaner/bikaner-to-karni-mata-cab-fare"
+  },
+  {
+    "url": "/jabalpur/jabalpur-to-bhopal-cab-fare"
+  },
+  {
+    "url": "/jabalpur/jabalpur-to-nagpur-cab-fare"
+  },
+  {
+    "url": "/jabalpur/jabalpur-to-bandhavgarh-cab-fare"
+  },
+  {
+    "url": "/jabalpur/jabalpur-to-kanha-cab-fare"
+  },
+  {
+    "url": "/jabalpur/jabalpur-to-bhedaghat-cab-fare"
+  },
+  {
+    "url": "/jabalpur/jabalpur-to-gwalior-cab-fare"
+  },
+  {
+    "url": "/jabalpur/jabalpur-to-raipur-cab-fare"
+  },
+  {
+    "url": "/jabalpur/jabalpur-to-khajuraho-cab-fare"
+  },
+  {
+    "url": "/aligarh/aligarh-to-delhi-cab-fare"
+  },
+  {
+    "url": "/aligarh/aligarh-to-agra-cab-fare"
+  },
+  {
+    "url": "/aligarh/aligarh-to-mathura-cab-fare"
+  },
+  {
+    "url": "/aligarh/aligarh-to-noida-cab-fare"
+  },
+  {
+    "url": "/aligarh/aligarh-to-gurgaon-cab-fare"
+  },
+  {
+    "url": "/aligarh/aligarh-to-bareilly-cab-fare"
+  },
+  {
+    "url": "/aligarh/aligarh-to-moradabad-cab-fare"
+  },
+  {
+    "url": "/aligarh/aligarh-to-meerut-cab-fare"
+  },
+  {
+    "url": "/bareilly/bareilly-to-delhi-cab-fare"
+  },
+  {
+    "url": "/bareilly/bareilly-to-lucknow-cab-fare"
+  },
+  {
+    "url": "/bareilly/bareilly-to-nainital-cab-fare"
+  },
+  {
+    "url": "/bareilly/bareilly-to-haldwani-cab-fare"
+  },
+  {
+    "url": "/bareilly/bareilly-to-moradabad-cab-fare"
+  },
+  {
+    "url": "/bareilly/bareilly-to-aligarh-cab-fare"
+  },
+  {
+    "url": "/bareilly/bareilly-to-pilibhit-cab-fare"
+  },
+  {
+    "url": "/bareilly/bareilly-to-agra-cab-fare"
+  },
+  {
+    "url": "/meerut/meerut-to-delhi-cab-fare"
+  },
+  {
+    "url": "/meerut/meerut-to-noida-cab-fare"
+  },
+  {
+    "url": "/meerut/meerut-to-gurgaon-cab-fare"
+  },
+  {
+    "url": "/meerut/meerut-to-haridwar-cab-fare"
+  },
+  {
+    "url": "/meerut/meerut-to-rishikesh-cab-fare"
+  },
+  {
+    "url": "/meerut/meerut-to-dehradun-cab-fare"
+  },
+  {
+    "url": "/meerut/meerut-to-muzaffarnagar-cab-fare"
+  },
+  {
+    "url": "/meerut/meerut-to-moradabad-cab-fare"
+  },
+  {
+    "url": "/moradabad/moradabad-to-delhi-cab-fare"
+  },
+  {
+    "url": "/moradabad/moradabad-to-bareilly-cab-fare"
+  },
+  {
+    "url": "/moradabad/moradabad-to-nainital-cab-fare"
+  },
+  {
+    "url": "/moradabad/moradabad-to-jim-corbett-cab-fare"
+  },
+  {
+    "url": "/moradabad/moradabad-to-meerut-cab-fare"
+  },
+  {
+    "url": "/moradabad/moradabad-to-haridwar-cab-fare"
+  },
+  {
+    "url": "/moradabad/moradabad-to-dehradun-cab-fare"
+  },
+  {
+    "url": "/moradabad/moradabad-to-aligarh-cab-fare"
+  },
+  {
+    "url": "/jhansi/jhansi-to-gwalior-cab-fare"
+  },
+  {
+    "url": "/jhansi/jhansi-to-orchha-cab-fare"
+  },
+  {
+    "url": "/jhansi/jhansi-to-khajuraho-cab-fare"
+  },
+  {
+    "url": "/jhansi/jhansi-to-kanpur-cab-fare"
+  },
+  {
+    "url": "/jhansi/jhansi-to-bhopal-cab-fare"
+  },
+  {
+    "url": "/jhansi/jhansi-to-agra-cab-fare"
+  },
+  {
+    "url": "/jhansi/jhansi-to-lucknow-cab-fare"
+  },
+  {
+    "url": "/jhansi/jhansi-to-delhi-cab-fare"
+  },
+  {
+    "url": "/kolkata/kolkata-to-digha-cab-fare"
+  },
+  {
+    "url": "/kolkata/kolkata-to-mandarmani-cab-fare"
+  },
+  {
+    "url": "/kolkata/kolkata-to-sundarbans-cab-fare"
+  },
+  {
+    "url": "/kolkata/kolkata-to-siliguri-cab-fare"
+  },
+  {
+    "url": "/kolkata/kolkata-to-darjeeling-cab-fare"
+  },
+  {
+    "url": "/kolkata/kolkata-to-asansol-cab-fare"
+  },
+  {
+    "url": "/kolkata/kolkata-to-durgapur-cab-fare"
+  },
+  {
+    "url": "/kolkata/kolkata-to-puri-cab-fare"
+  },
+  {
+    "url": "/dhanbad/dhanbad-to-ranchi-cab-fare"
+  },
+  {
+    "url": "/dhanbad/dhanbad-to-bokaro-cab-fare"
+  },
+  {
+    "url": "/dhanbad/dhanbad-to-asansol-cab-fare"
+  },
+  {
+    "url": "/dhanbad/dhanbad-to-kolkata-cab-fare"
+  },
+  {
+    "url": "/dhanbad/dhanbad-to-patna-cab-fare"
+  },
+  {
+    "url": "/dhanbad/dhanbad-to-gaya-cab-fare"
+  },
+  {
+    "url": "/dhanbad/dhanbad-to-deoghar-cab-fare"
+  },
+  {
+    "url": "/dhanbad/dhanbad-to-jamshedpur-cab-fare"
+  },
+  {
+    "url": "/muzaffarpur/muzaffarpur-to-patna-cab-fare"
+  },
+  {
+    "url": "/muzaffarpur/muzaffarpur-to-darbhanga-cab-fare"
+  },
+  {
+    "url": "/muzaffarpur/muzaffarpur-to-motihari-cab-fare"
+  },
+  {
+    "url": "/muzaffarpur/muzaffarpur-to-samastipur-cab-fare"
+  },
+  {
+    "url": "/muzaffarpur/muzaffarpur-to-gaya-cab-fare"
+  },
+  {
+    "url": "/muzaffarpur/muzaffarpur-to-varanasi-cab-fare"
+  },
+  {
+    "url": "/muzaffarpur/muzaffarpur-to-raxaul-cab-fare"
+  },
+  {
+    "url": "/muzaffarpur/muzaffarpur-to-sitamarhi-cab-fare"
   }
 ]
