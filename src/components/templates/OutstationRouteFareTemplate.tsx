@@ -23,6 +23,7 @@ import { ParsedRouteData } from "@/lib/urlParser";
 import { cityCabRoutes, CITY_DISPLAY_NAMES } from "@/data/cityCabRoutes";
 import { POPULAR_ROUTES as airportCabRoutes } from "@/data/airportRoutes";
 import { getRouteDetails } from "@/data/outstationRouteData";
+import { getTopRoutesForCity } from "@/data/outstationTopRoutes";
 
 import EEATSection from "@/components/shared/EEATSection";
 import InternalLinks from "@/components/shared/InternalLinks";
@@ -268,6 +269,14 @@ export default function OutstationRouteFareTemplate({
     const e = endCity.toLowerCase();
     return e.includes("bodh gaya") || e.includes("bodhgaya");
   }, [endCity]);
+
+  const startCityTopRoutes = useMemo(() => {
+    return getTopRoutesForCity(startCity, endCity, 8);
+  }, [startCity, endCity]);
+
+  const endCityTopRoutes = useMemo(() => {
+    return getTopRoutesForCity(endCity, startCity, 8);
+  }, [endCity, startCity]);
 
 
   // ----------------------------------------------------------
@@ -810,8 +819,8 @@ Please confirm the final fare and availability.`;
 
         <div
           className={`fixed bottom-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled
-              ? "translate-y-0 opacity-100"
-              : "translate-y-full opacity-0"
+            ? "translate-y-0 opacity-100"
+            : "translate-y-full opacity-0"
             }`}
         >
           <div className="bg-gray-950 text-white border-t border-white/10 shadow-2xl">
@@ -1188,8 +1197,8 @@ Please confirm the final fare and availability.`;
                         type="button"
                         onClick={() => setTripType("one-way")}
                         className={`rounded-xl py-3 font-bold transition ${tripType === "one-way"
-                            ? "bg-primary text-white shadow-md"
-                            : "bg-gray-100 text-gray-700 hover:bg-gray-200"
+                          ? "bg-primary text-white shadow-md"
+                          : "bg-gray-100 text-gray-700 hover:bg-gray-200"
                           }`}
                       >
                         One Way
@@ -1200,8 +1209,8 @@ Please confirm the final fare and availability.`;
                         type="button"
                         onClick={() => setTripType("round-trip")}
                         className={`rounded-xl py-3 font-bold transition ${tripType === "round-trip"
-                            ? "bg-primary text-white shadow-md"
-                            : "bg-gray-100 text-gray-700 hover:bg-gray-200"
+                          ? "bg-primary text-white shadow-md"
+                          : "bg-gray-100 text-gray-700 hover:bg-gray-200"
                           }`}
                       >
                         Round Trip
@@ -1480,7 +1489,7 @@ Please confirm the final fare and availability.`;
             ROUTE SUMMARY
         ====================================================== */}
 
-        <section className="py-12 px-4">
+        {/* <section className="py-12 px-4">
 
           <div className="max-w-7xl mx-auto">
 
@@ -1570,25 +1579,25 @@ Please confirm the final fare and availability.`;
 
           </div>
 
-        </section>
+        </section> */}
 
 
         {/* =====================================================
             VEHICLE FARE TABLE
         ====================================================== */}
 
-        <section className="py-12 px-4 bg-muted/30 border-y">
+        <section id="fleet" className="py-8 px-4 bg-muted/30 border-y">
 
           <div className="max-w-7xl mx-auto">
 
-            <div className="text-center max-w-6xl mx-auto mb-12">
+            <div className="text-center max-w-6xl mx-auto mb-8">
 
-              <span className="section-badge">
+              {/* <span className="section-badge">
                 CAB FARE
-              </span>
+              </span> */}
 
               <h2 className="section-title mt-3">
-                {startCity} to {endCity} Taxi Fare by Vehicle
+                {startCity} to {endCity} Cab & Taxi Fare by Vehicle
               </h2>
 
               <p className="mt-4 text-muted-foreground">
@@ -1743,14 +1752,14 @@ Please confirm the final fare and availability.`;
         ====================================================== */}
         <section className="py-12 px-4 bg-slate-50 border-b border-slate-200">
           <div className="max-w-7xl mx-auto">
-            <div className="text-center max-w-7xl mx-auto mb-12">
-              <span className="text-xs uppercase tracking-wider font-extrabold text-primary bg-primary/10 px-3 py-1 rounded-full">
+            <div className="text-center max-w-7xl mx-auto mb-8">
+              {/* <span className="text-xs uppercase tracking-wider font-extrabold text-primary bg-primary/10 px-3 py-1 rounded-full">
                 Smart Comparison
-              </span>
+              </span> */}
               <h2 className="text-2xl sm:text-3xl font-black mt-3 text-slate-900">
                 Outstation Cab vs. Train vs. Public Bus: {startCity} to {endCity}
               </h2>
-              <p className="text-slate-600 text-sm mt-2 max-w-2xl mx-auto">
+              <p className="text-slate-600 text-sm mt-2 max-w-6xl mx-auto">
                 Why taking a private outstation cab is the most convenient, flexible, and comfortable choice for families, elders, and travelers with luggage.
               </p>
             </div>
@@ -1817,10 +1826,10 @@ Please confirm the final fare and availability.`;
         ====================================================== */}
         <section className="py-12 px-4 bg-white border-b border-slate-200">
           <div className="max-w-7xl mx-auto">
-            <div className="text-center max-w-7xl mx-auto mb-12">
-              <span className="text-xs uppercase tracking-wider font-extrabold text-primary bg-primary/10 px-3 py-1 rounded-full">
+            <div className="text-center max-w-7xl mx-auto mb-8">
+              {/* <span className="text-xs uppercase tracking-wider font-extrabold text-primary bg-primary/10 px-3 py-1 rounded-full">
                 Highway Insights
-              </span>
+              </span> */}
               <h2 className="text-2xl sm:text-3xl font-black mt-3 text-slate-900">
                 {startCity} to {endCity} Route Distance & Travel Details
               </h2>
@@ -1913,12 +1922,12 @@ Please confirm the final fare and availability.`;
         {/* =====================================================
             POPULAR SIGHTSEEING IN & AROUND DESTINATION
         ====================================================== */}
-        <section className="py-14 px-4 bg-slate-50 border-b border-slate-200">
+        <section className="py-8 px-4 bg-slate-50 border-b border-slate-200">
           <div className="max-w-7xl mx-auto">
-            <div className="text-center max-w-3xl mx-auto mb-12">
-              <span className="text-xs uppercase tracking-wider font-extrabold text-primary bg-primary/10 px-3 py-1 rounded-full">
+            <div className="text-center max-w-6xl mx-auto mb-8">
+              {/* <span className="text-xs uppercase tracking-wider font-extrabold text-primary bg-primary/10 px-3 py-1 rounded-full">
                 Explore {endCity}
-              </span>
+              </span> */}
               <h2 className="text-2xl sm:text-3xl font-black mt-3 text-slate-900">
                 Top Places to Visit in & Around {endCity}
               </h2>
@@ -1948,50 +1957,106 @@ Please confirm the final fare and availability.`;
         {/* =====================================================
             NEW SECTION 3: POPULAR PICKUP & DROP POINTS
         ====================================================== */}
-        <section className="py-12 px-4 bg-white border-b border-slate-200">
+        <section className="py-8 px-4 bg-slate-50/60 border-y border-slate-200">
           <div className="max-w-7xl mx-auto">
-            <div className="text-center max-w-7xl mx-auto mb-12">
-              <span className="text-xs uppercase tracking-wider font-extrabold text-primary bg-primary/10 px-3 py-1 rounded-full">
-                Extensive Coverage
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-black mt-3 text-slate-900">
-                Popular Pickup & Drop Points
+            {/* Section Header */}
+            <div className="text-center max-w-6xl mx-auto mb-8">
+              {/* <span className="inline-flex items-center gap-1.5 text-xs uppercase tracking-wider font-bold text-primary bg-primary/10 px-3.5 py-1.5 rounded-full">
+                Doorstep Coverage
+              </span> */}
+              <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight mt-3 text-slate-900">
+                Popular Pickup &amp; Drop Points
               </h2>
-              <p className="text-slate-600 text-sm mt-2 max-w-2xl mx-auto">
-                Direct doorstep pickup across all residential colonies, railway junctions, and
-                airports in {startCity} with drop anywhere in {endCity}.
+              <p className="text-slate-600 text-sm sm:text-base mt-2.5 leading-relaxed">
+                Direct doorstep pickup across major residential hubs, railway stations, and
+                airports in <span className="font-semibold text-slate-800">{startCity}</span> with
+                convenient drop anywhere in{" "}
+                <span className="font-semibold text-slate-800">{endCity}</span>.
               </p>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-8">
-              {/* Pickup in Origin */}
-              <div className="bg-slate-50 p-6 rounded-2xl border border-slate-200 shadow-sm">
-                <h3 className="font-bold text-slate-900 text-lg mb-4 flex items-center gap-2">
-                  <IoLocationSharp className="text-primary text-xl" /> Top Pickup Hubs in {startCity}
-                </h3>
-                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-slate-700">
-                  {routeDetails.pickupLocalities.map((loc, idx) => (
-                    <li key={idx} className="flex items-center gap-2 bg-white p-2.5 rounded-xl border border-slate-200/70 shadow-2xs">
-                      <FaCheckCircle className="text-primary flex-shrink-0" />
-                      <span className="truncate" title={loc}>{loc}</span>
-                    </li>
-                  ))}
-                </ul>
+            {/* Two-Column Location Cards */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+              {/* Pickup Card (Origin) */}
+              <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden flex flex-col">
+                <div className="px-6 py-4 bg-slate-50/80 border-b border-slate-200/80 flex items-center justify-between gap-3">
+                  <div className="flex items-center gap-3">
+                    <div className="w-9 h-9 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                      <IoLocationSharp className="text-lg" />
+                    </div>
+                    <div>
+                      <span className="block text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                        Origin City
+                      </span>
+                      <h3 className="font-bold text-slate-900 text-base sm:text-lg leading-tight">
+                        Pickup Hubs in {startCity}
+                      </h3>
+                    </div>
+                  </div>
+
+                  {routeDetails?.pickupLocalities?.length > 0 && (
+                    <span className="text-xs font-semibold text-slate-600 bg-white px-2.5 py-1 rounded-full border border-slate-200 shrink-0">
+                      {routeDetails.pickupLocalities.length} Areas
+                    </span>
+                  )}
+                </div>
+
+                <div className="p-6 flex-1">
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    {routeDetails?.pickupLocalities?.map((loc, idx) => (
+                      <li
+                        key={idx}
+                        className="flex items-start gap-2.5 p-3 rounded-xl bg-slate-50/70 hover:bg-primary/5 border border-slate-200/70 hover:border-primary/30 transition-colors"
+                      >
+                        <FaCheckCircle className="text-primary text-sm mt-0.5 shrink-0" />
+                        <span className="text-sm font-medium text-slate-700 leading-snug">
+                          {loc}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
 
-              {/* Drop in Destination */}
-              <div className="bg-slate-50 p-6 rounded-2xl border border-slate-200 shadow-sm">
-                <h3 className="font-bold text-slate-900 text-lg mb-4 flex items-center gap-2">
-                  <FaMapMarkerAlt className="text-primary" /> Top Drop Locations in {endCity}
-                </h3>
-                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-slate-700">
-                  {routeDetails.dropPoints.map((dp, idx) => (
-                    <li key={idx} className="flex items-center gap-2 bg-white p-2.5 rounded-xl border border-slate-200/70 shadow-2xs">
-                      <FaCheckCircle className="text-primary flex-shrink-0" />
-                      <span className="truncate" title={dp}>{dp}</span>
-                    </li>
-                  ))}
-                </ul>
+              {/* Drop Card (Destination) */}
+              <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden flex flex-col">
+                <div className="px-6 py-4 bg-slate-50/80 border-b border-slate-200/80 flex items-center justify-between gap-3">
+                  <div className="flex items-center gap-3">
+                    <div className="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                      <FaMapMarkerAlt className="text-base" />
+                    </div>
+                    <div>
+                      <span className="block text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                        Destination City
+                      </span>
+                      <h3 className="font-bold text-slate-900 text-base sm:text-lg leading-tight">
+                        Drop Locations in {endCity}
+                      </h3>
+                    </div>
+                  </div>
+
+                  {routeDetails?.dropPoints?.length > 0 && (
+                    <span className="text-xs font-semibold text-slate-600 bg-white px-2.5 py-1 rounded-full border border-slate-200 shrink-0">
+                      {routeDetails.dropPoints.length} Points
+                    </span>
+                  )}
+                </div>
+
+                <div className="p-6 flex-1">
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    {routeDetails?.dropPoints?.map((dp, idx) => (
+                      <li
+                        key={idx}
+                        className="flex items-start gap-2.5 p-3 rounded-xl bg-slate-50/70 hover:bg-emerald-50/50 border border-slate-200/70 hover:border-emerald-200 transition-colors"
+                      >
+                        <FaCheckCircle className="text-emerald-600 text-sm mt-0.5 shrink-0" />
+                        <span className="text-sm font-medium text-slate-700 leading-snug">
+                          {dp}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             </div>
           </div>
@@ -2002,10 +2067,10 @@ Please confirm the final fare and availability.`;
         ====================================================== */}
         <section className="py-14 px-4 bg-slate-50 border-b border-slate-200">
           <div className="max-w-7xl mx-auto">
-            <div className="text-center max-w-3xl mx-auto mb-12">
-              <span className="text-xs uppercase tracking-wider font-extrabold text-primary bg-primary/10 px-3 py-1 rounded-full">
+            <div className="text-center max-w-6xl mx-auto mb-8">
+              {/* <span className="text-xs uppercase tracking-wider font-extrabold text-primary bg-primary/10 px-3 py-1 rounded-full">
                 Tailored Journeys
-              </span>
+              </span> */}
               <h2 className="text-2xl sm:text-3xl font-black mt-3 text-slate-900">
                 Travel Purposes for {startCity} to {endCity} Cab Booking
               </h2>
@@ -2036,10 +2101,10 @@ Please confirm the final fare and availability.`;
         ====================================================== */}
         <section className="py-12 px-4 bg-white border-b border-slate-200">
           <div className="max-w-7xl mx-auto">
-            <div className="text-center max-w-7xl mx-auto mb-12">
-              <span className="text-xs uppercase tracking-wider font-extrabold text-primary bg-primary/10 px-3 py-1 rounded-full">
+            <div className="text-center max-w-7xl mx-auto mb-8">
+              {/* <span className="text-xs uppercase tracking-wider font-extrabold text-primary bg-primary/10 px-3 py-1 rounded-full">
                 100% Transparent
-              </span>
+              </span> */}
               <h2 className="text-2xl sm:text-3xl font-black mt-3 text-slate-900">
                 Fare Inclusions, Exclusions & Rental Terms
               </h2>
@@ -2216,11 +2281,11 @@ Please confirm the final fare and availability.`;
 
           <div className="max-w-7xl mx-auto">
 
-            <div className="text-center max-w-6xl mx-auto mb-12">
+            <div className="text-center max-w-6xl mx-auto mb-8">
 
-              <span className="section-badge">
+              {/* <span className="section-badge">
                 TAXI SERVICES
-              </span>
+              </span> */}
 
               <h2 className="section-title mt-3">
                 Taxi Services from {startCity} to {endCity}
@@ -2305,11 +2370,11 @@ Please confirm the final fare and availability.`;
 
           <div className="max-w-7xl mx-auto">
 
-            <div className="text-center max-w-6xl mx-auto mb-12">
+            <div className="text-center max-w-6xl mx-auto mb-8">
 
-              <span className="section-badge">
+              {/* <span className="section-badge">
                 DISTANCE & TIME
-              </span>
+              </span> */}
 
               <h2 className="section-title mt-3">
                 {startCity} to {endCity} Distance & Travel Time
@@ -2376,11 +2441,11 @@ Please confirm the final fare and availability.`;
 
           <div className="max-w-5xl mx-auto">
 
-            <div className="text-center mb-12">
+            <div className="text-center mb-8">
 
-              <span className="section-badge">
+              {/* <span className="section-badge">
                 JOURNEY PLANNER
-              </span>
+              </span> */}
 
               <h2 className="section-title mt-3">
                 Travel Tips for {startCity} to {endCity}
@@ -2481,11 +2546,11 @@ Please confirm the final fare and availability.`;
 
           <div className="max-w-7xl mx-auto">
 
-            <div className="text-center max-w-6xl mx-auto mb-12">
+            <div className="text-center max-w-6xl mx-auto mb-8">
 
-              <span className="section-badge">
+              {/* <span className="section-badge">
                 FARE INFORMATION
-              </span>
+              </span> */}
 
               <h2 className="section-title mt-3">
                 Toll & Additional Charges for {startCity} to {endCity}
@@ -2583,15 +2648,15 @@ Please confirm the final fare and availability.`;
             DRIVER / SERVICE EXPERIENCE
         ====================================================== */}
 
-        <section className="py-12 px-4 bg-muted/30">
+        <section className="py-8 px-4 bg-muted/30">
 
           <div className="max-w-7xl mx-auto">
 
-            <div className="text-center max-w-6xl mx-auto mb-12">
+            <div className="text-center max-w-6xl mx-auto mb-8">
 
-              <span className="section-badge">
+              {/* <span className="section-badge">
                 CAB SERVICE
-              </span>
+              </span> */}
 
               <h2 className="section-title mt-3">
                 What to Expect on Your {startCity} to {endCity} Cab Trip
@@ -2717,7 +2782,7 @@ Please confirm the final fare and availability.`;
             ONE WAY CAB
         ====================================================== */}
 
-        <section className="py-12 px-4">
+        <section className="py-8 px-4">
 
           <div className="max-w-6xl mx-auto">
 
@@ -2725,9 +2790,9 @@ Please confirm the final fare and availability.`;
 
               <div>
 
-                <span className="section-badge">
+                {/* <span className="section-badge">
                   ONE WAY TAXI
-                </span>
+                </span> */}
 
                 <h2 className="section-title mt-4">
                   {startCity} to {endCity} One Way Cab
@@ -2855,11 +2920,11 @@ Please confirm the final fare and availability.`;
 
           <div className="max-w-7xl mx-auto">
 
-            <div className="text-center max-w-6xl mx-auto mb-12">
+            <div className="text-center max-w-6xl mx-auto mb-8">
 
-              <span className="section-badge">
+              {/* <span className="section-badge">
                 HOW TO BOOK
-              </span>
+              </span> */}
 
               <h2 className="section-title mt-3">
                 How to Book a Cab from {startCity} to {endCity}
@@ -2937,11 +3002,11 @@ Please confirm the final fare and availability.`;
 
           <div className="max-w-7xl mx-auto">
 
-            <div className="text-center max-w-6xl mx-auto mb-12">
+            <div className="text-center max-w-6xl mx-auto mb-8">
 
-              <span className="section-badge">
+              {/* <span className="section-badge">
                 WHY CHOOSE US
-              </span>
+              </span> */}
 
               <h2 className="section-title mt-3">
                 Why Book Your {startCity} to {endCity} Cab With Chiku Cabs?
@@ -3003,15 +3068,15 @@ Please confirm the final fare and availability.`;
         </section>
 
         {/* Customer Testimonials */}
-        <section className="py-16 bg-muted/30 border-y">
+        <section className="py-8 bg-muted/30 border-y">
           <div className="max-w-7xl mx-auto px-4">
-            <div className="text-center mb-16">
-              <div
+            <div className="text-center mb-8">
+              {/* <div
                 className="section-badge mx-auto"
                 style={{ display: "inline-flex" }}
               >
                 REVIEWS
-              </div>
+              </div> */}
 
               <h2 className="section-title">
                 Travelers Love Our Transparent Pricing
@@ -3063,13 +3128,13 @@ Please confirm the final fare and availability.`;
 
         <section className="py-12 px-4 bg-muted/30 border-y">
 
-          <div className="max-w-4xl mx-auto">
+          <div className="max-w-6xl mx-auto">
 
-            <div className="text-center mb-12">
+            <div className="text-center mb-8">
 
-              <span className="section-badge">
+              {/* <span className="section-badge">
                 FAQ
-              </span>
+              </span> */}
 
               <h2 className="section-title mt-3">
                 Frequently Asked Questions About {startCity} to {endCity}
@@ -3122,78 +3187,7 @@ Please confirm the final fare and availability.`;
         </section>
 
 
-        {/* =====================================================
-            RELATED LINKS
-        ====================================================== */}
-
-        <section className="py-12 px-4">
-
-          <div className="max-w-6xl mx-auto">
-
-            <div className="text-center mb-10">
-
-              <span className="section-badge">
-                EXPLORE MORE
-              </span>
-
-              <h2 className="section-title mt-3">
-                More Cab Services
-              </h2>
-
-            </div>
-
-
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-
-              <a
-                href="/outstation-cabs"
-                className="rounded-xl border bg-white p-5 font-bold transition hover:border-primary hover:text-primary"
-              >
-                Outstation Cabs
-              </a>
-
-
-              <a
-                href="/tempo-traveller-on-rent"
-                className="rounded-xl border bg-white p-5 font-bold transition hover:border-primary hover:text-primary"
-              >
-                Tempo Traveller
-              </a>
-
-
-              <a
-                href="/hire-innova-crysta-on-rent"
-                className="rounded-xl border bg-white p-5 font-bold transition hover:border-primary hover:text-primary"
-              >
-                Innova Crysta
-              </a>
-
-
-              <a
-                href="/airport-taxi"
-                className="rounded-xl border bg-white p-5 font-bold transition hover:border-primary hover:text-primary"
-              >
-                Airport Taxi
-              </a>
-
-            </div>
-
-          </div>
-
-        </section>
-
-
-        {/* =====================================================
-            INTERNAL LINKS
-        ====================================================== */}
-
-        <div className="max-w-7xl mx-auto px-4 pb-10">
-
-          <InternalLinks
-            parsedData={parsedData}
-          />
-
-        </div>
+        
 
 
         {/* =====================================================
@@ -3204,9 +3198,9 @@ Please confirm the final fare and availability.`;
 
           <div className="max-w-6xl mx-auto overflow-hidden rounded-3xl bg-gray-950 px-6 py-14 text-center text-white sm:px-12">
 
-            <span className="inline-flex rounded-full bg-white/10 px-4 py-2 text-sm font-bold">
+            {/* <span className="inline-flex rounded-full bg-white/10 px-4 py-2 text-sm font-bold">
               READY TO TRAVEL?
-            </span>
+            </span> */}
 
             <h2 className="mt-5 text-3xl sm:text-5xl font-black">
               Book Your {startCity} to {endCity} Cab
@@ -3262,6 +3256,188 @@ Please confirm the final fare and availability.`;
           city={startCity}
           vehicle={vehicleFromUrl || "Cab"}
         />
+
+         
+
+
+        {/* =====================================================
+            TOP ROUTES IN START & DESTINATION CITIES
+        ====================================================== */}
+        <section className="py-10 bg-gray-50 border-t border-slate-200">
+          <div className="max-w-7xl mx-auto px-4">
+            <div className="text-center mb-10">
+              {/* <span className="inline-block text-xs font-bold uppercase tracking-wider text-primary bg-primary/10 px-3.5 py-1.5 rounded-full mb-3">
+                Intercity Cab Routes
+              </span> */}
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900">
+                Top Routes in {startCity}
+              </h2>
+              <p className="text-gray-600 max-w-6xl mx-auto mt-2 text-sm sm:text-base">
+                Discover popular outstation taxi services departing from {startCity} with verified chauffeurs and affordable fares.
+              </p>
+            </div>
+
+            {/* Table Container */}
+            <div className="bg-white rounded-xl border border-slate-200 shadow-xs overflow-hidden">
+              {/* Table Header (Hidden on small mobile, visible from md up) */}
+              <div className="hidden md:grid md:grid-cols-12 items-center px-6 py-4 bg-slate-50/70 border-b border-slate-200 text-slate-900 font-bold text-base">
+                <div className="col-span-4">Cabs from {startCity}</div>
+                <div className="col-span-4">Included kms &amp; Extra fare</div>
+                <div className="col-span-4">Cab Price</div>
+              </div>
+
+              {/* Mobile Header */}
+              <div className="md:hidden px-5 py-4 bg-slate-50/70 border-b border-slate-200">
+                <h2 className="font-bold text-lg text-slate-900">
+                  Cabs from {startCity}
+                </h2>
+              </div>
+
+              {/* Route Rows */}
+              <div className="divide-y divide-slate-200">
+                {startCityTopRoutes.map((route, idx) => {
+                  const dist = Number(route.distance || 0);
+
+                  // Estimated travel time (~50 km/h avg highway speed)
+                  const totalMins = Math.round((dist / 50) * 60);
+                  const hrs = Math.floor(totalMins / 60);
+                  const mins = totalMins % 60;
+                  const durationText =
+                    dist > 0
+                      ? `${hrs > 0 ? `${hrs} hr ` : ""}${mins > 0 ? `${mins} mins` : ""} (appx.)`
+                      : "Best Rate Guaranteed";
+
+                  // Calculate fare directly using your formula (defaults to ₹9/km Sedan rate)
+                  const perKmRate = 9;
+                  const baseFare = dist > 0 ? calculateFare(dist, perKmRate) : 1085;
+                  return (
+                    <div
+                      key={idx}
+                      className="grid grid-cols-1 md:grid-cols-12 items-start md:items-center gap-4 px-5 sm:px-6 py-5 hover:bg-slate-50/60 transition-colors"
+                    >
+                      {/* Column 1: Route Name & Distance / Duration */}
+                      <div className="md:col-span-4">
+                        <a
+                          href={route.url}
+                          className="font-bold text-slate-900 hover:text-primary text-base transition-colors block"
+                        >
+                          {route.from} to {route.to} Cabs
+                        </a>
+                        <p className="text-xs sm:text-sm text-slate-500 mt-1">
+                          {dist > 0 ? `${dist} kms | ${durationText}` : durationText}
+                        </p>
+                      </div>
+
+                      {/* Column 2: Included Kms & Extra Fare */}
+                      <div className="md:col-span-4">
+                        <div className="flex items-center gap-1.5 font-bold text-slate-800 text-sm">
+                          <span className="text-slate-900 font-extrabold">✓</span>
+                          <span>
+                            {dist > 0 ? `${dist} kms included` : "Doorstep pickup included"}
+                          </span>
+                        </div>
+                        <p className="text-xs sm:text-sm text-slate-500 mt-1 pl-4">
+                          {dist > 0
+                            ? `Extra fare ₹${perKmRate}/km after ${dist} kms`
+                            : "Transparent per-km outstation billing"}
+                        </p>
+                      </div>
+
+                      {/* Column 3: Cab Price + VIEW CABS Button (Scrolls to #fleet) */}
+                      <div className="md:col-span-4 flex items-center justify-between md:justify-end gap-4 pt-2 md:pt-0 border-t md:border-t-0 border-slate-100">
+                        <div className="md:text-left md:mr-auto">
+                          <div className="text-xl sm:text-2xl font-extrabold text-slate-900 leading-none">
+                            ₹{baseFare.toLocaleString("en-IN")}
+                          </div>
+                          {/* <div className="text-[11px] sm:text-xs text-slate-500 mt-1">
+                            + ₹{taxAmount.toLocaleString("en-IN")} (Taxes &amp; Charges)
+                          </div> */}
+                        </div>
+
+                        <a
+                          href="#fleet"
+                          className="shrink-0 px-6 py-2.5 rounded-full bg-primary hover:from-[#2b85d6] hover:to-[#1565c0] text-white font-bold text-xs uppercase tracking-wider shadow-sm hover:shadow transition-all active:scale-95"
+                        >
+                          VIEW CABS
+                        </a>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* =====================================================
+            INTERNAL LINKS
+        ====================================================== */}
+
+        
+
+          {/* <InternalLinks
+            parsedData={parsedData}
+          /> */}
+
+        {/* =====================================================
+            RELATED LINKS
+        ====================================================== */}
+
+        <section className="py-6 px-4">
+
+          <div className="max-w-6xl mx-auto">
+
+            <div className="text-center mb-8">
+
+              {/* <span className="section-badge">
+                EXPLORE MORE
+              </span> */}
+
+              <h2 className="section-title mt-3">
+                More Cab Services
+              </h2>
+
+            </div>
+
+
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+              <a
+                href="/outstation-cabs"
+                className="rounded-xl border bg-white p-5 font-bold transition hover:border-primary hover:text-primary"
+              >
+                Outstation Cabs
+              </a>
+
+
+              <a
+                href="/tempo-traveller-on-rent"
+                className="rounded-xl border bg-white p-5 font-bold transition hover:border-primary hover:text-primary"
+              >
+                Tempo Traveller
+              </a>
+
+
+              <a
+                href="/hire-innova-crysta-on-rent"
+                className="rounded-xl border bg-white p-5 font-bold transition hover:border-primary hover:text-primary"
+              >
+                Innova Crysta
+              </a>
+
+
+              <a
+                href="/airport-taxi"
+                className="rounded-xl border bg-white p-5 font-bold transition hover:border-primary hover:text-primary"
+              >
+                Airport Taxi
+              </a>
+
+            </div>
+
+          </div>
+
+        </section>
 
       </main>
     </>

@@ -20,12 +20,12 @@ export default function EEATSection({
       <div className="max-w-7xl mx-auto">
         {/* Trust Headline */}
         <div className="text-center mb-16">
-          <div
+          {/* <div
             className="section-badge mx-auto"
             style={{ display: "inline-flex" }}
           >
             WHY TRUST CHIKU CABS
-          </div>
+          </div> */}
           <h2 className="section-title">
             India's Most Trusted {vehicle || "Cab"} Service
             {city ? ` in ${city}` : ""} Since 2015

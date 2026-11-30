@@ -21,16 +21,16 @@ export default function RouteMapSection({
   )}&output=embed`;
 
   return (
-    <section className="py-24 bg-muted/30 border-y">
+    <section className="py-8 bg-muted/30 border-y">
       <div className="max-w-7xl mx-auto px-4">
         {/* Heading */}
-        <div className="text-center mb-16">
-          <div
+        <div className="text-center mb-8">
+          {/* <div
             className="section-badge mx-auto"
             style={{ display: "inline-flex" }}
           >
             ROUTE MAP
-          </div>
+          </div> */}
 
           <h2 className="section-title">
             {startCity} to {endCity} Route Map
