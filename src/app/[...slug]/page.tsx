@@ -796,7 +796,7 @@ export default async function DynamicRoutePage({
           ? [
             {
               q: `What is the Innova Crysta rental price${parsed.origin ? ` in ${parsed.origin}` : ""}?`,
-              a: `Innova rental starts from ₹14/km, Crysta from ₹17/km, and HyCross from ₹20/km. Prices include fuel, driver allowance, and GST. Call 8448445504 for exact pricing.`,
+              a: `Innova rental starts from ₹16/km, Crysta from ₹17/km, and HyCross from ₹18/km. Prices include fuel, driver allowance, and GST. Call 8448445504 for exact pricing.`,
             },
             {
               q: "What's the difference between Innova and Innova Crysta?",

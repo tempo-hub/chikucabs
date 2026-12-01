@@ -204,7 +204,7 @@ Please share booking confirmation and driver assignment.`;
     () => [
       {
         q: `What is the Innova and Innova Crysta cab fare from ${startCity} to ${endCity}?`,
-        a: `Innova taxi rentals start at ₹14/km for standard Innova and ₹17/km for Toyota Innova Crysta. Total fare from ${startCity} to ${endCity} starts from ₹${startingFare} (standard) and ₹${crystaFare} (Crysta) for ${distance} km, including vehicle rental, fuel expenses, and driver allowances with zero hidden charges.`,
+        a: `Innova taxi rentals start at ₹16/km for standard Innova and ₹17/km for Toyota Innova Crysta. Total fare from ${startCity} to ${endCity} starts from ₹${startingFare} (standard) and ₹${crystaFare} (Crysta) for ${distance} km, including vehicle rental, fuel expenses, and driver allowances with zero hidden charges.`,
       },
       {
         q: `What seating configurations are available in Innova Crysta rentals?`,

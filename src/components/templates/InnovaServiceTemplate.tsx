@@ -1038,7 +1038,7 @@ Please share the best quote and driver details.`;
             </div>
             <div className="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
               <span className="font-bold text-slate-900 block mb-1">Zero Cancellation Surcharge</span>
-              Cancel up to 24 hours prior to scheduled departure for an instant 100% refund.
+              Cancel up to 24 hours prior to scheduled departure for a 100% refund processed within 24 to 48 hours.
             </div>
             <div className="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
               <span className="font-bold text-slate-900 block mb-1">24/7 Operations Support</span>

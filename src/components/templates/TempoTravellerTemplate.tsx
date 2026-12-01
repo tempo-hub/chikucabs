@@ -579,7 +579,7 @@ export default function TempoTravellerTemplate({
     },
     {
       q: `What is the cancellation, modification, and refund policy?`,
-      a: `We provide complete flexibility with 100% free cancellation if canceled up to 24 hours prior to scheduled departure. Advance booking deposits are refunded instantly to your original payment mode without hidden penalty deductions.`,
+      a: `We provide complete flexibility with 100% free cancellation if canceled up to 24 hours prior to scheduled departure. Advance booking deposits are refunded 24 to 48 hours to your original payment mode without hidden penalty deductions.`,
     },
     {
       q: `How far in advance should I reserve a Tempo Traveller during peak holiday seasons?`,

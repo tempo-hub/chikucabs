@@ -281,8 +281,7 @@ const generateFAQs = (vehicle: string): FAQItem[] => [
   },
   {
     q: "What is the cancellation and rescheduling policy for sightseeing bookings?",
-    a: "Chiku Cabs offers a 100% free cancellation policy up to 24 hours prior to the scheduled pickup time with zero cancellation charges and instant refund. You can also reschedule your sightseeing date or time free of cost by contacting our 24×7 support desk.",
-  },
+a: "Chiku Cabs offers a 100% free cancellation policy up to 24 hours prior to your scheduled pickup time, with zero cancellation charges and a full refund processed within 24 to 48 hours. You can also reschedule your sightseeing date or time free of cost by contacting our 24×7 support desk.",  },
   {
     q: "Do you provide doorstep pickup from railway stations, airports, or hotels?",
     a: "Yes. We provide 100% doorstep pickup and drop from any location in the city—including hotel lobbies, railway junctions, airport terminals, or residential addresses—at no additional surcharge.",
